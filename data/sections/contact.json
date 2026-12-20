@@ -19,11 +19,11 @@
             "subtitleDescription": "Si ho prefereixes, pots posar-te en contacte amb mi a través de les següents opcions:"
         }
     },
-
     "items": [
         "@link{profile.contact.address}",
         "@link{profile.contact.phone}",
         "@link{profile.contact.email}",
+        "@link{profile.contact.website}",
         "@link{profile.contact.linkedin}",
         "@link{profile.contact.facebook}",
         "@link{profile.contact.instagram}"
