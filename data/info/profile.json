@@ -1,24 +1,20 @@
 {
     "name": "Evelia Molina",
     "profilePictureUrl": "images/pictures/avatar.png",
-
     "locales": {
         "en": {
             "credits": "Designed by <strong><a class='light' href='https://github.com/evemf'>Evelia Molina</a></strong>",
-            "role": "Web Developer"
+            "role": "Frontend Web Developer"
         },
-
         "es": {
             "credits": "Hecho por <strong><a class='light' href='https://github.com/evemf'>Evelia Molina</a></strong>",
-            "role": "Desarrolladora web"
+            "role": "Desarrolladora web frontend"
         },
-
         "ca": {
             "credits": "Fet per <strong><a class='light' href='https://github.com/evemf'>Evelia Molina</a></strong>",
-            "role": "Desenvolupadora Web"
+            "role": "Desenvolupadora web frontend"
         }
     },
-
     "contact": {
         "address": {
             "id": "address",
@@ -27,7 +23,6 @@
             "faIcon": "fa-solid fa-city",
             "href": null
         },
-
         "email": {
             "id": "email",
             "value": "evemolina7@gmail.com",
@@ -35,7 +30,6 @@
             "faIcon": "fa-solid fa-envelope",
             "href": "mailto:evemolina7@gmail.com"
         },
-
         "facebook": {
             "id": "facebook",
             "value": "Evelia Molina",
@@ -43,7 +37,6 @@
             "faIcon": "fa-brands fa-facebook",
             "href": "https://www.facebook.com/evelia.molinafernandez/"
         },
-
         "github": {
             "id": "github",
             "value": "@evemf",
@@ -51,7 +44,6 @@
             "faIcon": "fa-brands fa-github",
             "href": "https://github.com/evemf"
         },
-
         "instagram": {
             "id": "instagram",
             "value": "@eve_mf",
@@ -59,7 +51,6 @@
             "faIcon": "fa-brands fa-instagram",
             "href": "https://www.instagram.com/eve_mf/"
         },
-
         "linkedin": {
             "id": "linkedin",
             "value": "@eveliamolina",
@@ -67,13 +58,19 @@
             "faIcon": "fa-brands fa-linkedin",
             "href": "linkedin.com/in/eveliamolina"
         },
-
         "phone": {
             "id": "phone",
             "value": "676120936",
             "valueShort": "676120936",
             "faIcon": "fa-solid fa-phone",
             "href": "tel:676120936"
+        },
+        "website": {
+            "id": "website",
+            "value": "EveliaX · eveliax.com",
+            "valueShort": "eveliax.com",
+            "faIcon": "fa-solid fa-globe",
+            "href": "https://eveliax.com/"
         }
     }
 }
